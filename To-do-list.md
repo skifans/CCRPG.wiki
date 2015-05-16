@@ -9,3 +9,4 @@
 * Spells
 * Convert to .exe
 * Have shop load save files from the same place as the map files.
+* Add ability for shop to have different save files.
