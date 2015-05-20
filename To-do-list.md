@@ -6,6 +6,7 @@
 * Alex Saunders provide latest armour and item list
 * Update shop with latest armour list (Adam P)
 * Spells
+* in the fight area add attack image/animation on center stage
 * Convert to .exe
 * Have shop load save files from the same place as the map files.
 * Add ability for shop to have different save files.
