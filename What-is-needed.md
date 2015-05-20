@@ -2,11 +2,12 @@ Hey alex,
 just before i delete these things i want to go over it with you, so i don't get rid of something we need.
 Just put a star after the ones that can be deleted.
 
-shop.zip
-Tkinter.py
-Tkinter
-Shop.py (not shop.py the one with the capital S)
-.gitignore
+* shop.zip
+* Tkinter.py
+* Tkinter
+* Shop.py (not shop.py the one with the capital S)
+* .gitignore
+
 textures (only the ones listed next)
 - blank.gif
 - fieldTexture.gif
