@@ -2,7 +2,6 @@
 * Backgrounds (various)
 * Character sprites (various)
 * Shop location
-* Overwriting saves
 * Inn (Callum)
 * Alex Saunders provide latest armour and item list
 * Update shop with latest armour list (Adam P)
