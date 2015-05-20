@@ -3,7 +3,6 @@
 * Character sprites (various)
 * Shop location
 * Overwriting saves
-* Name isn't saved properly (just reads as x)
 * Inn (Callum)
 * Alex Saunders provide latest armour and item list
 * Update shop with latest armour list (Adam P)
