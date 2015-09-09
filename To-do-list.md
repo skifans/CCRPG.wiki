@@ -9,3 +9,4 @@
 * Convert to .exe
 * Add ability for shop to automatically detect player class.
 * When using the leave command in the shop you are still prompted to "enter a number" (you do leave though)
+* Saving which items are equiped
