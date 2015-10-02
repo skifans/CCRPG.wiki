@@ -4,7 +4,6 @@
 * Shop location
 * Inn (Callum)
 * Spells
-* Made the code needed to display a combat gif but now need the gifs.
 * Make gifs for combat display.
 * Convert to .exe
 * Add ability for shop to automatically detect player class.
